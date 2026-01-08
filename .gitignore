@@ -1,8 +1,12 @@
+# --- Identitas File yang Disembunyikan ---
+
 # Compiled class file
 *.class
 
-# Log file
+# Log file (Catatan sistem)
 *.log
+*.sql
+*.sqlite
 
 # BlueJ files
 *.ctxt
@@ -10,7 +14,7 @@
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
 
-# Package Files #
+# --- Package Files (File yang dikompres) ---
 *.jar
 *.war
 *.nar
@@ -18,7 +22,27 @@
 *.zip
 *.tar.gz
 *.rar
+*.7z
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# --- Virtual Machine & Crash Logs ---
 hs_err_pid*
 replay_pid*
+
+# --- OS Metadata (File sampah bawaan Windows/Mac) ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Build Folders (Hasil kompilasi) ---
+bin/
+build/
+out/
+target/
+
+# --- IDE Settings (Pengaturan Editor) ---
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
